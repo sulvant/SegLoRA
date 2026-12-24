@@ -1,0 +1,31 @@
+# 数据集（体积大，自行下载）
+data/
+
+# 预训练权重
+pretrained/
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+checkpoints/
+outputs/
+runs/
+wandb/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 密钥与本地配置
+.env
+*.key
+*.pem
+
+# 日志与编辑器
+*.log
+.idea/
+.vscode/
+.DS_Store
